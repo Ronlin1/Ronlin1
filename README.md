@@ -34,15 +34,15 @@
 
 ####  💬 Ask me about:
 🔸Python  <br>
-🔸Solidity <br>
+🔸AI/ML & Data Engineering <br>
 🔸Technical Writing <br>
 🔸Blockchain <br>
-🔸Digital Marketing<br>
+🔸Community Building <br>
 🔸FinTechs  <br>
 
 #### 🌱 I’m currently learning:
 🔸C | Embedded Systems <br>
-🔸Artificial Intelligence <br>
+🔸QML <br>
 🔸Flutter <br>
 🔸Robotics Process Automation <br>
 
